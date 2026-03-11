@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArheoLog | Muzeu Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top-nav">
+    <div class="logo">Arheo<span>Log</span></div>
+    <div class="nav-links">
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('descoperiri')">Descoperiri</a>
+        <a onclick="showPage('arhiva')">Arhivă</a>
+        <a onclick="showPage('instrumente')">Harta & QR</a>
+    </div>
+</nav>
+
+<section id="home" class="page active">
+    <div class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+        <p style="font-size: 2em;">Muzeul de buzunar</p>
+            <h1 class="reveal-left">MISTERUL <span class="highlight">TRECUTULUI</span></h1>
+            <p class="typing"></p>
+            <div class="hero-btns reveal-bottom">
+                <button class="btn-main" onclick="showPage('descoperiri')">Explorează Situl</button>
+                <button class="btn-outline" onclick="showPage('arhiva')">Vezi Arhiva</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="descoperiri" class="page">
+    <div class="section">
+        <h2 class="reveal-top">Descoperiri Recente</h2>
+        <div class="accordion-wrapper reveal-bottom">
+            <div class="accordion-item active" style="background-image: url('h.jpg.jpeg');">
+                <div class="accordion-content">
+                    <div class="icon">🏺</div>
+                    <div class="text">
+                        <h3>Vas Ceramic</h3>
+                        <p>Descoperit în stratul superior al sitului.</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </div>
+</section>
+<section id="arhiva" class="page">
+
+    <div class="section">
+
+        <h2 class="reveal-top">Arhiva de Șantier</h2>
+
+        <div class="accordion-wrapper reveal-bottom">
+
+            <div class="accordion-item" style="background-image: url('c.jpg.jpeg'); width: 100%; height: 100%;">
+
+                <div class="accordion-content"><div class="icon">📄</div><div class="text"><h3>Schelet</h3><p>La Cimișlia au fost descoperite morminte vechi de aproximativ 2000–3000 de ani, cu schelete umane și vase din lut, din epoca cuprului și epoca bronzului.</p></div></div>
+
+            </div>
+
+            <div class="accordion-item active" style="background-image: url('f.jpg.jpeg');">
+
+                <div class="accordion-content"><div class="icon">📐</div><div class="text"><h3>Vase</h3><p>Vase din lut descoperite la Cimișlia, vechi de aproximativ 2000–3000 de ani, din epoca cuprului și a bronzului.</p></div></div>
+
+            </div>
+
+            <div class="accordion-item" style="background-image: url('j.jpg.jpeg');">
+
+                <div class="accordion-content"><div class="icon">📓</div><div class="text"><h3>Oase</h3><p>Unelte din os sau corn, lucrate manual. Ele erau folosite de oamenii din vechime pentru cusut, prelucrarea pielii și alte activități meșteșugărești.</p></div></div>
+
+            </div>
+
+            <div class="accordion-item" style="background-image: url('n.jpg.jpeg');">
+
+                <div class="accordion-content"><div class="icon">🔍</div><div class="text"><h3>Vas</h3><p>Un vas din ceramică și un obiect din bronz. Vasul era folosit pentru păstrarea sau prepararea alimentelor, iar obiectul din bronz era probabil ornament sau piesă pentru haine.</p></div></div>
+
+            </div>
+
+            <div class="accordion-item" style="background-image: url('o.jpg.jpeg');">
+
+                <div class="accordion-content"><div class="icon">🪙</div><div class="text"><h3>Aur</h3><p>Fragmente de foiță de aur(aproximativ 1000-2000 de ani) de la podoabe sau obiecte funerare.</p></div></div>
+
+            </div>
+
+            <div class="accordion-item" style="background-image: url('p.jpg.jpeg');">
+
+                <div class="accordion-content"><div class="icon">📸</div><div class="text"><h3>Schelet</h3><p>Schelet găsit în Lipoveni.</p></div></div>
+
+            </div>
+
+            <div class="accordion-item" style="background-image: url('r.jpg.jpeg');">
+
+                <div class="accordion-content"><div class="icon">📷</div><div class="text"><h3>Piese din bronz</h3><p>Piese din bronz din vârfuri de lance din Epoca Bronzului de aproximativ 2000-2500 de ani.</p></div></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</section>
+<section id="instrumente" class="page">
+    <div class="section">
+        <h2 class="reveal-top">Localizare & Documentație</h2>
+        
+        <div class="tools" style="display: flex; flex-wrap: wrap; gap: 25px; justify-content: center; align-items: stretch; margin-top: 30px;">
+            
+            <div class="map-box reveal-left" style="flex: 1; min-width: 320px; background: rgba(255, 255, 255, 0.05); padding: 20px; border-radius: 12px; border: 1px solid rgba(255, 102, 0, 0.2);">
+                <h3 style="font-family: 'Cinzel', serif; color: #ff6600; margin-bottom: 15px;">Localizare Sit — Gura Galbenei</h3>
+                <div style="width: 100%; height: 350px; overflow: hidden; border-radius: 8px; border: 1px solid #444;">
+                    
+                       <inframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2737.568460673449!2d28.696623076846!3d46.70311639016938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b992034de9d275%3A0xd14ac3f1f2aab97d!2sCimitirul%20Bisericii%20%E2%80%9ESf%C3%A2ntul%20Gheorghe%E2%80%9D!5e0!3m2!1sro!2smd!4v1709758000000!5m2!1sro!2smd" ></inframe>
+                       <!-- MARKER rosu-->
+                <iframe
+                    width="200%"
+                    height="200%"
+                    style="border:0;"
+                    loading="lazy"
+                    allowfullscreen
+                    src="https://www.google.com/maps?q=46.703106,28.699063&z=14&output=embed">
+                </iframe>
+
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 10px; color: #ccc;">Raionul Cimișlia, Gura Galbenei</p>
+            </div>
+
+            <div class="qr-box reveal-right" style="flex: 0 1 320px; background: rgba(255, 255, 255, 0.05); padding: 20px; border-radius: 12px; border: 1px solid rgba(255, 102, 0, 0.2); text-align: center; display: flex; flex-direction: column; justify-content: center;">
+                <h3 style="font-family: 'Cinzel', serif; color: #ff6600; margin-bottom: 15px;">Scanare Document</h3>
+                <div style="margin: 20px auto; background: white; padding: 10px; border-radius: 8px; width: fit-content;">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://site.ro&color=255-102-0" alt="QR Code" style="display: block;">
+                </div>
+                <p style="font-family: 'Lora', serif; color: #eee; margin-top: 10px;">Scanează pentru PDF oficial</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
